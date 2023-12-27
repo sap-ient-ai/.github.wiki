@@ -1,3 +1,11 @@
+We're looking into SSM-related.
+
+https://github.com/sap-ient-ai/ssm
+
+
+Below is summarized by GPT4. I don't like it and will manually redo at some point. (pi)
+
+
 # Mamba: Innovations and Historical Pathway in Sequence Modeling
 
 Mamba represents a significant advancement in sequence modeling by utilizing structured state spaces. It provides remarkable efficiency and performance improvements. The development of Mamba has been through a historical pathway of innovations, each contributing to its current capabilities. Below is an organized structure of Mamba's development, key innovations, and useful resources.
@@ -6,7 +14,7 @@ Mamba represents a significant advancement in sequence modeling by utilizing str
 
 Mamba is a cutting-edge model in the field of sequence modeling, known for its linear-time processing and efficiency. Special thanks to BeeGass from the Discord community who specializes in SSM-related projects and has provided a simplified version of Mamba.
 
-- **Repository**: [BeeGass's Simplified Mamba](https://github.com/sap-ient-ai/ssm)
+- **Repository**: Minimal HiPPO: https://github.com/sap-ient-ai/ssm
   - **Features**: With fewer than 300 weights, it precompiles in 7 minutes on an A6000 and produces good output in 10 epochs (3 minutes) when trained on TinyShakespeare.
 
 ## Historical Development
