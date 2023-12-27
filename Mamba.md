@@ -4,6 +4,11 @@ BeeGass has started on a series of presentations on the Discord.
 
 See https://github.com/sap-ient-ai/ssm
 
+^ With fewer than 300 weights, it precompiles in 7 minutes on an A6000 and produces good output in 10 epochs (3 minutes) when trained on TinyShakespeare.
+
+That's pretty amazing.
+
+- - -
 
 Below is summarized by GPT4. I don't like it and will manually redo at some point. (pi)
 
@@ -12,18 +17,12 @@ Below is summarized by GPT4. I don't like it and will manually redo at some poin
 
 Mamba represents a significant advancement in sequence modeling by utilizing structured state spaces. It provides remarkable efficiency and performance improvements. The development of Mamba has been through a historical pathway of innovations, each contributing to its current capabilities. Below is an organized structure of Mamba's development, key innovations, and useful resources.
 
-## Introduction to Mamba
-
-Mamba is a cutting-edge model in the field of sequence modeling, known for its linear-time processing and efficiency. Special thanks to BeeGass from the Discord community who specializes in SSM-related projects and has provided a simplified version of Mamba.
-
-- **Repository**: Minimal HiPPO: https://github.com/sap-ient-ai/ssm
-  - **Features**: With fewer than 300 weights, it precompiles in 7 minutes on an A6000 and produces good output in 10 epochs (3 minutes) when trained on TinyShakespeare.
 
 ## Historical Development
 
 The development of Mamba is built upon several key innovations in sequence modeling:
 
-- **Based**: The initial foundation, specifics not found.
+- **Based**: Newer: TODO Research this: https://hazyresearch.stanford.edu/blog/2023-12-11-zoology2-based
 - **Mamba (S6)**: Current version, emphasizing linear-time processing and efficiency.
 - **S4 (Structured State Space Sequences)**: Predecessor to Mamba, focusing on structured state spaces for sequence modeling.
 - **HHH (Hungry Hungry Hippos)**: A significant step towards advanced language modeling with state space models.
