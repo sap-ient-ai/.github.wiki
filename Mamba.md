@@ -1,6 +1,8 @@
-We're looking into SSM-related.
+Some of us have started digging into Mamba (and it's predecessors (and successors))
 
-https://github.com/sap-ient-ai/ssm
+BeeGass has started on a series of presentations on the Discord.
+
+See https://github.com/sap-ient-ai/ssm
 
 
 Below is summarized by GPT4. I don't like it and will manually redo at some point. (pi)
