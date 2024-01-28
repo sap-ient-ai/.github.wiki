@@ -54,6 +54,8 @@ What qualities does a neural engine need to have?
         What if LLM can repeatedly contemplate, think/distill thoughts and fine-tune on these new conclusions?
         What if the engine can extract targeted information from its environment (e.g. read a new arxiv paper/blogpost)
 
+    🔹 [TODO] Wake/Sleep / Dreaming
+
 🔸 [TODO] Maslow's hierarchy of drives
 
 🔸 [TODO] Evolutionary learning (neuroevolution?)
