@@ -38,6 +38,8 @@ What qualities does a neural engine need to have?
         Dynamical systems / SSM / mamba / ...
 
 🔸 Learning
+    🔹 [TODO] Intrinsic learning
+
     🔹 One-shot learning
         We don't need to get run over at 1000 red lights to learn to wait for the green when we cross the road
         - Our bio-system releases chemicals to strongly reinforce certain patterns
