@@ -56,4 +56,6 @@ What qualities does a neural engine need to have?
 
 🔸 [TODO] Maslow's hierarchy of drives
 
+🔸 [TODO] Evolutionary learning (neuroevolution?)
+
 ```
