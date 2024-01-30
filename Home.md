@@ -21,7 +21,10 @@ What qualities does a neural engine need to have?
 🔸 Local
     (bio-networks act locally, backprop requires global forward-then-backward)
 
-🔸 Scale-Free
+🔸 Scale-Free / pondering
+    Current Transformer has fixed nFlops per generated token.
+    Want a model that is able to "ponder" a hard token.
+
     letter <-> word, word <-> phrase, phrase <-> sentence, etc.
     Need a mechanism that handles arbitrary abstraction
     It's ugly to separate into fixed "N layers" (won't scale)
