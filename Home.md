@@ -4,6 +4,8 @@
 
 I had a quick go at mapping out an overview of what's relevant/missing in the quest to unlock machine intelligence.
 
+TODO: We need a simple architecture that covers all these bases! (our own brains do!)
+
 Basically I'm thinking: What properties do bio-brains have that AI is lacking?
 
 Here's the _second_ draft:
@@ -11,6 +13,9 @@ Here's the _second_ draft:
 ```
 # Considerations
 What qualities does a neural engine need to have?
+
+🔸 Inference and training together!
+   in LLM, in-context-learning isn't actually _learning_ (model doesn't get updated)
 
 🔸 Homogeneity
     Neocortical tissue is homogenous.
@@ -39,6 +44,7 @@ What qualities does a neural engine need to have?
     - Recursion / looping
         Our brains loop. We learn to loop. e.g. socratic dialogue, problem-solving
         Dynamical systems / SSM / mamba / ...
+    RL sucks (takes many tries)
 
 🔸 Learning
     🔹 [TODO] Intrinsic learning
